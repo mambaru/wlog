@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.10)
-project(wlog VERSION "0.9.14")
+project(wlog VERSION "0.9.16")
 
 include(cmake/ci.cmake)
 
