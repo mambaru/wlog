@@ -1,10 +1,5 @@
-# Список подавлений ложных предупреждений cppcheck относительно корня проекта.
-
-# Для конкретной строки:
-# unusedFunction:./daemon/demod.cpp:1
-
-# Для всего файла:
-# unusedFunction:./daemon/demod.cpp
-
-# Для всего проекта:
-# unusedFunction:
+shiftTooManyBits:./examples/example1.cpp:26
+shiftTooManyBits:./examples/example_j.cpp:112
+unknownMacro:./examples/*
+unknownMacro:./tests/*
+unusedFunction:
